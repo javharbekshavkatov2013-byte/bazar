@@ -1,0 +1,20 @@
+SUCCESS: {
+  "detected_lang": "ar",
+  "original_text": "على أي حال، أنا أقول أنني لا أعيش في أوزبكستان. لكنني الآن أسافر إلى أمريكا. لكن ليس...",
+  "translated_text": "Har holda, men O'zbekistonda yashamasligimni aytaman. Lekin hozir Amerikaga ketyapman. Lekin emas..."
+}
+SUCCESS: {
+  "detected_lang": "uz",
+  "original_text": "Va nihoyat, u yerda ishlamoqda.",
+  "translated_text": "وأخيراً، هو يعمل هناك."
+}
+SUCCESS: {
+  "detected_lang": "uz",
+  "original_text": "Va nihoyat bot yana ishlamoqda.",
+  "translated_text": "وأخيراً، يعمل البوت مرة أخرى."
+}
+SUCCESS: {
+  "detected_lang": "ar",
+  "original_text": "وأخيراً، يعمل البوت مرة أخرى.",
+  "translated_text": "Va nihoyat, bot yana ishlayapti."
+}
